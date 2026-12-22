@@ -587,12 +587,12 @@
     </div>
 
     <div style="display:flex;gap:8px;margin-bottom:16px;">
-      <button type="button" class="btn btn-primary" id="subtab-mod-btn" onclick="switchAdminSub('mod')" data-i18n="sub_mods">Управление модами</button>
-      <button type="button" class="btn btn-ghost" id="subtab-news-btn" onclick="switchAdminSub('news')" data-i18n="sub_news">Управление новостями</button>
+      <button type="button" class="btn btn-ghost" id="subtab-mod-btn" onclick="switchAdminSub('mod')" data-i18n="sub_mods">Управление модами</button>
+      <button type="button" class="btn btn-primary" id="subtab-news-btn" onclick="switchAdminSub('news')" data-i18n="sub_news">Управление новостями</button>
     </div>
 
     <!-- Mod Form -->
-    <div id="admin-sub-mod" style="display: block;">
+    <div id="admin-sub-mod" style="display: none;">
       <form id="modForm" class="form-grid" onsubmit="saveMod(event)">
         <input type="hidden" id="editModId" value="">
         <div class="field">
@@ -662,7 +662,7 @@
     </div>
 
     <!-- News Form -->
-    <div id="admin-sub-news" style="display: none;">
+    <div id="admin-sub-news" style="display: block;">
       <form id="newsForm" class="form-grid" onsubmit="saveNews(event)">
         <div class="field full">
           <label data-i18n="lbl_news_title">Заголовок новости *</label>
@@ -769,6 +769,12 @@
     }
   ],
   "news": [
+    {
+      "id": "news-1797964985075",
+      "date": "22.12.2026",
+      "title": "Вышел мод High North",
+      "text": "Данный мод добавляет острова Архангельской области ( архипелаг Новая Земля), вырезан из заброшенной карты(ныне поглощённой TST) Belt Of The Tundra."
+    },
     {
       "id": "news-1797953838721",
       "date": "22.12.2026",
